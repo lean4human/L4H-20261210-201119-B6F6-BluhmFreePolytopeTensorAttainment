@@ -9,5 +9,37 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-201119-B6F6-BluhmFreePolytopeTensorAttainment",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does every bounded free polytope $D_A$ admit positive integers $n,m$ and tuples $X\\in D_A(n)$ and $Y\\in D_A^\\square(m)$ such that\n$$\n\\lambda_{\\max}\\!\\left(\\sum_{i=1}^g X_i\\otimes Y_i\\right)\n=\n\\sup_{\\substack{n',m'\\ge1\\\\ X'\\in D_A(n'),\\ Y'\\in D_A^\\square(m')}}\n\\lambda_{\\max}\\!\\left(\\sum_{i=1}^g X_i'\\otimes Y_i'\\right)?\n$$\nThe supremum runs over all positive integer pairs of matrix sizes. Here $\\otimes$ is the Kronecker product and $\\lambda_{\\max}$ is the largest eigenvalue of a Hermitian matrix.",
+          "title": "Finite-dimensional attainment of the tensor optimum for a free polytope",
+          "value": "An affirmative answer would give a finite pair of matrix sizes at which the all-level inclusion constant can be attained for each bounded free polytope."
+        },
+        "zh": {
+          "statement": "对每个有界自由多面体 $D_A$，是否存在正整数 $n,m$ 及矩阵元组 $X\\in D_A(n)$、$Y\\in D_A^\\square(m)$，使得\n$$\n\\lambda_{\\max}\\!\\left(\\sum_{i=1}^g X_i\\otimes Y_i\\right)\n=\n\\sup_{\\substack{n',m'\\ge1\\\\ X'\\in D_A(n'),\\ Y'\\in D_A^\\square(m')}}\n\\lambda_{\\max}\\!\\left(\\sum_{i=1}^g X_i'\\otimes Y_i'\\right)?\n$$\n上确界遍历所有由正整数组成的矩阵尺寸对。这里 $\\otimes$ 为克罗内克积，$\\lambda_{\\max}$ 为厄米矩阵的最大特征值。",
+          "title": "自由多面体张量最优值的有限维可达性",
+          "value": "若答案为肯定，则对每个有界自由多面体，都有一对有限的矩阵尺寸可使目标函数取到全层包含常数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Andreas Bluhm",
+          "Eric Evert",
+          "Igor Klep",
+          "Victor Magron",
+          "Ion Nechita"
+        ],
+        "locator": "§3.3.1, opening paragraph, p. 19. Equation (14) is in §3.3, p. 18. The discussion after Propositions 3.12 and 3.13 continues on p. 20.",
+        "path": "README.md",
+        "prior_credit": "Bluhm, Evert, Klep, Magron and Nechita posed the attainment question. Their Theorem 3.10 identifies the objective value with a matrix convex inclusion constant and establishes fixed-level attainment.",
+        "revision": "d2633c56f76e410b50cdf277a8e12483a2fae986",
+        "sha256": "3c52180feb35f79f922a172721ba29bb92f2e317993ce5385b8fa373b28ecdbc"
+      },
+      "state": "preparing",
+      "target_digest": "ab1122a6f9acf77b0e018cc148deb8aa4d9d94191aa4c86eec218514bb12126f"
+    }
+  }
 }
