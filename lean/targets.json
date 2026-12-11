@@ -24,6 +24,30 @@
           "value": "若答案为肯定，则对每个有界自由多面体，都有一对有限的矩阵尺寸可使目标函数取到全层包含常数。"
         }
       },
+      "review": {
+        "boundary_cases": "比较和见证均排除零尺寸。零个变量时张量和为空和，取两个尺寸为一的空元组即得零。零行表示可通过补上恒成立的零行保留其可行域。",
+        "correspondence": {
+          "conclusion": "对每个有界铅笔存在正有限尺寸的一对可行元组，其张量和最大特征值等于全层上确界。Lean 用其中一个单位向量的 Rayleigh 值给出对全部可行张量和成立的半正定上界。",
+          "correspondence": "把候选对自身代入全层上界，并对给定单位向量取二次型，可得该值达到候选对的最大特征值。反过来，取达到全层上确界的可行对及其最大特征值的单位特征向量即可满足 Lean 形式。",
+          "definitions": "定义 2.4 的同基对角矩阵给出逐行半正定条件，其标量层在 Lean 中由实向量线性不等式刻画。命题 2.12(1) 给出对偶层的标量测试。张量和按指标对取矩阵元素。",
+          "hypotheses": "原文定理 3.10 和第 3.3.1 节的背景是有界自由多面体。实标量层坐标有界经所有单位向量同步压缩等价于各层算子范数一致有界。所有矩阵元组逐坐标厄米。",
+          "reviewer": "site-review-3KTkPOV1NBwqsdQ4BCz-LeZ6MBZ6w6B0AycjVRMzO2g",
+          "scope": "本题沿用原论文第 3.3.1 节式（14）的开头提问。见证尺寸按给定多面体选择。第 20 至 21 页 Question 3.15 的两个指定层包含性蕴含另有原文坐标和题号。",
+          "source_statement": "论文第 18 页式（14）在原自由多面体及其对偶的全层元组上对张量和的最大特征值取上确界。第 19 页第 3.3.1 节开头问其上确界是否由一对可行元组达到。"
+        },
+        "dependencies": "可读性桥接使用共同酉对角化、原文命题 2.12(1)、单位向量压缩和有限维厄米矩阵谱定理。冻结目标从 Mathlib 的矩阵、半正定及有限求和定义构造。",
+        "domains": "系数矩阵是有限实数组，标量点是实向量，矩阵元组在复数域上逐坐标厄米。张量空间用两个正尺寸的有限指标类型之积表达。",
+        "evidence": {
+          "audit_sha256": "4ce95fa99377babff501ca2676a8ed184a0c3ff16271b2dfb1d428c48bb7251a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9ee8d28e0a7ff501fb8740a6dfa89f336061fe3877f322ea431593e513a16185"
+        },
+        "nonvacuity": "原集合与对偶集合在各正层均含零元组，且有有界的非零变量实例，例如由两行系数一与负一给出的一维区间。原标量层含原点邻域，其极对偶有界，故两方均有全层范数界。",
+        "preparer": "site-publication-d2633c56f76e410b50cdf277a8e12483a2fae986",
+        "reviewer": "site-review-3KTkPOV1NBwqsdQ4BCz-LeZ6MBZ6w6B0AycjVRMzO2g",
+        "source_sha256": "3c52180feb35f79f922a172721ba29bb92f2e317993ce5385b8fa373b28ecdbc",
+        "target_digest": "ab1122a6f9acf77b0e018cc148deb8aa4d9d94191aa4c86eec218514bb12126f"
+      },
       "source": {
         "authors": [
           "Andreas Bluhm",
@@ -38,7 +62,7 @@
         "revision": "d2633c56f76e410b50cdf277a8e12483a2fae986",
         "sha256": "3c52180feb35f79f922a172721ba29bb92f2e317993ce5385b8fa373b28ecdbc"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ab1122a6f9acf77b0e018cc148deb8aa4d9d94191aa4c86eec218514bb12126f"
     }
   }
